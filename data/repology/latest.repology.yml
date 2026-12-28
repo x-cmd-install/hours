@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: hours
+  visiblename: hours
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: No-frills time tracking toolkit for command line nerds
+  maintainers:
+    - ilarvne@proton.me
+  licenses:
+    - MIT
 - repo: aur
   srcname: hours
   binname: hours
@@ -33,7 +44,7 @@
     - ilarvne@proton.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: hours
   visiblename: hours
   version: 0.6.0
@@ -44,7 +55,7 @@
     - ilarvne@proton.me
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: hours
   visiblename: hours
   version: 0.6.0
@@ -64,5 +75,29 @@
   summary: No-frills time tracking toolkit for command line nerds
   maintainers:
     - ilarvne@proton.me
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: hours
+  binname: hours
+  visiblename: hours
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: newest
+  summary: A no-frills time tracking toolkit for command line nerds
+  maintainers:
+    - nicknb@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: hours-bin
+  binname: hours-bin
+  visiblename: hours-bin
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: newest
+  summary: A no-frills time tracking toolkit for command line nerds
+  maintainers:
+    - nicknb@aur
   licenses:
     - MIT
